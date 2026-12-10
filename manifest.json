@@ -1,0 +1,26 @@
+{
+  "id": "https://pos-dev.blogspot.com/",
+  "name": "Point of Sale - Sachi",
+  "short_name": "Point of Sale - Sachi",
+  "description": "Sistem Point of Sale & Tracking Sachi Crafting",
+  "start_url": "https://pos-dev.blogspot.com/",
+  "scope": "https://pos-dev.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#17152F",
+  "theme_color": "#5146D8",
+  "icons": [
+    {
+      "src": "https://cdn.jsdelivr.net/gh/binovx/Sachi-Crafting@68c7e422f270dca1dcf2fc544e6540c2a945ce08/Favicon-Sachi.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn.jsdelivr.net/gh/binovx/Sachi-Crafting@68c7e422f270dca1dcf2fc544e6540c2a945ce08/Favicon-Sachi.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
